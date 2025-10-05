@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "id": "fabricbus",
+  "version": "${version}",
+  "name": "FabricBus",
+  "description": "",
+  "authors": [
+    "Neoforged",
+    "KSmc_brigade"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {},
+  "depends": {
+    "fabricloader": "*"
+  }
+}
